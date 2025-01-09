@@ -20,8 +20,8 @@
 
 [Semana 1] - 07/01 até 09/01
 
-- [ ] Encontrar principais arquivos responsáveis pela animacao
-- [ ] Documentar achados, observações, e ideias na wiki
+- [x] Encontrar principais arquivos responsáveis pela animacao
+- [x] Documentar achados, observações, e ideias na wiki
 
 - [ ] Remover ou prevenir animação de carregamento padrão
 - [ ] Adicionar uma nova animação que inicie assim que o cabo usb for plugado
