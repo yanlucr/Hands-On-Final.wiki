@@ -13,4 +13,9 @@
 
 # João Pedro Abensur Amoedo
 
+[Semana 1] - 07/01 até 09/01
+
+- [ ] Encontrar principais arquivos responsáveis pela animacao
+- [ ] Documentar achados, observações, e ideias na wiki
+
 # Pedro Jorge de Oliveira Sena Junior
