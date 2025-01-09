@@ -8,7 +8,7 @@
 - [x] Baixar o código fonte do LineageOS e compilar com o dispositivo G100
 - [x] Extrair os arquivos proprietários do dispositivo G100
 - [x] Explorar, inicialmente, os arquivos de kernel
-
+- [x] Auxílio no planejamento através da distribuição e organização do cronograma Grantt
 # Lucas do Nascimento Silva
 
 # João Pedro Abensur Amoedo
