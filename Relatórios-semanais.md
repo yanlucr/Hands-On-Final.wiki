@@ -1,6 +1,11 @@
 # Yan Lucas Cavalcante Rodrigues
 
 # Alcir Heber Castro Figueiredo
+[Semana 1] - 07/01 até 09/01
+- [x] Testes iniciais para estudar o comportamento do android ao rodar vídeos
+- [x] Exploração inicial do código fonte do android (SystemUI, MediaRouter, AudioService)
+- [x] Participação da organização do planejamento das atividades da equipe
+
 
 # Odalisio Leite da Silva Neto
 
