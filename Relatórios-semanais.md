@@ -18,4 +18,8 @@
 - [ ] Encontrar principais arquivos responsáveis pela animacao
 - [ ] Documentar achados, observações, e ideias na wiki
 
+- [ ] Remover ou prevenir animação de carregamento padrão
+- [ ] Adicionar uma nova animação que inicie assim que o cabo usb for plugado
+- [ ] Documentar processo na wiki
+
 # Pedro Jorge de Oliveira Sena Junior
