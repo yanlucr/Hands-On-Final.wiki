@@ -4,6 +4,11 @@
 
 # Odalisio Leite da Silva Neto
 
+[Semana 1] - 07/01 até 09/01
+- [x] Baixar o código fonte do LineageOS e compilar com o dispositivo G100
+- [x] Extrair os arquivos proprietários do dispositivo G100
+- [x] Explorar, inicialmente, os arquivos de kernel
+
 # Lucas do Nascimento Silva
 
 # João Pedro Abensur Amoedo
