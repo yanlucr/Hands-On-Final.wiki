@@ -23,6 +23,7 @@
 - [x] Encontrar principais arquivos responsáveis pela animacao
 - [x] Documentar achados, observações, e ideias na wiki
 
+[Semana 2] - 09/01 até 16/01
 - [ ] Remover ou prevenir animação de carregamento padrão
 - [ ] Adicionar uma nova animação que inicie assim que o cabo usb for plugado
 - [ ] Documentar processo na wiki
