@@ -3,6 +3,8 @@
 - [x] Criação do repositório e do template inicial da Wiki
 - [x] Definição e separação das atividades principais e subtarefas da equipe
 - [x] Exploração do código fonte Android para busca de arquivos relevantes a rotação de tela
+[Semana 2] - 09/01 até 16/01
+- [x] Implementação inicial da rotação de tela
 
 # Alcir Heber Castro Figueiredo
 [Semana 1] - 07/01 até 09/01
