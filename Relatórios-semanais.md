@@ -29,7 +29,7 @@
 [Semana 2] - 09/01 até 16/01
 - [x] Conversão dos Shader (Circle, Ellipse e Rounded Box) para Python
 - [x] Criaçao de um novo Shader para carregamento
-- [] Implementação do novo Shader
+- [ ] Implementação do novo Shader
 
 # João Pedro Abensur Amoedo
 
