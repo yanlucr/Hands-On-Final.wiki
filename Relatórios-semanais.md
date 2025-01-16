@@ -5,7 +5,8 @@
 - [x] Exploração do código fonte Android para busca de arquivos relevantes a rotação de tela
 
 [Semana 2] - 09/01 até 16/01
-- [x] Implementação inicial da rotação de tela
+- [x] Implementação inicial da rotação de tela (funciona para qualquer áudio)
+- [x] Implementação alternativa da rotação de tela (funciona apenas para galeria)
 
 # Alcir Heber Castro Figueiredo
 [Semana 1] - 07/01 até 09/01
