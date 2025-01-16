@@ -23,6 +23,13 @@
 - [x] Auxílio no planejamento através da distribuição e organização do cronograma Grantt
 
 # Lucas do Nascimento Silva
+[Semana 1] - 07/01 até 09/01
+- [x] Exploração dos códigos fontes: RippleShader e RippleView
+
+[Semana 2] - 09/01 até 16/01
+- [x] Conversão dos Shader (Circle, Ellipse e Rounded Box) para Python
+- [x] Criaçao de um novo Shader para carregamento
+- [] Implementação do novo Shader
 
 # João Pedro Abensur Amoedo
 
