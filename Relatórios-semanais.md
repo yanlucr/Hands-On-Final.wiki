@@ -23,6 +23,18 @@
 - [x] Explorar, inicialmente, os arquivos de kernel
 - [x] Auxílio no planejamento através da distribuição e organização do cronograma Grantt
 
+[Semana 2] - 09/01 até 16/01
+- Preparo e apresentação do projeto aos orientadores
+- Planejamento do uso do ccache para otimizar a compilação
+
+[Semana 3] - 21/01 até 23/01
+- [x] Multiplas compilações (duração em média de 10h)
+- [x] Implementação do RotationButtonController.java ao código do LineageOS 21.0)
+- [x] Build e envio da versão ao G100
+- [ ] Teste da funcionalidade
+
+
+
 # Lucas do Nascimento Silva
 [Semana 1] - 07/01 até 09/01
 - [x] Exploração dos códigos fontes: RippleShader e RippleView
