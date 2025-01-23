@@ -26,8 +26,8 @@ Bem-vindo à wiki do projeto **SystemUI para Moto G100**. Aqui você encontrará
 
 ### 3. Portabilidade para Moto G100
 
-#### [3. Fazer o port das funcionalidades do emulador para o Moto G100](./3-Fazer-o-port-das-funcionalidades-do-emulador-para-o-Moto-G100.md)
-- Objetivo: Adaptar o SystemUI modificado para funcionar no dispositivo Moto G100, garantindo compatibilidade e desempenho.
+#### [3. Fazer o port das funcionalidades do emulador para o Moto G100](https://github.com/yanlucr/Hands-On-Final/wiki/3-%E2%80%90-Fazer-o-port-das-funcionalidades-do-emulador-para-o-Moto-G100)
+- Objetivo: Adaptar o SystemUI modificado para funcionar no dispositivo Moto G100, garantindo o correto funcionamento da funcionalidade.
 
 ---
 
