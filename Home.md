@@ -1,5 +1,3 @@
- Wiki - Projeto SystemUI para Moto G100
-
 Bem-vindo à wiki do projeto **SystemUI para Moto G100**. Aqui você encontrará os links para as tarefas principais do projeto, cada uma detalhada em páginas separadas com informações sobre objetivos, progresso e recursos utilizados.
 
 ## Tarefas Definidas
