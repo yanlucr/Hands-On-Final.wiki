@@ -31,7 +31,8 @@
 - [x] Multiplas compilações (duração em média de 10h)
 - [x] Implementação do RotationButtonController.java ao código do LineageOS 21.0)
 - [x] Build e envio da versão ao G100
-- [ ] Teste da funcionalidade
+- [x] Teste da funcionalidade
+- [x] Melhorias da wiki home e da task 3.
 
 
 
