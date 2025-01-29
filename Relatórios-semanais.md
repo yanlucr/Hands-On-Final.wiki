@@ -8,6 +8,12 @@
 - [x] Implementação inicial da rotação de tela (funciona para qualquer áudio)
 - [x] Implementação alternativa da rotação de tela (funciona apenas para galeria)
 
+[Semana 3] - 21/01 até 23/01
+- [x] Busca por outras maneiras de identificar um vídeo tocando (implementação não funcionando no G100)
+
+[Semana 3] - 28/01 até 30/01
+- [] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
+
 # Alcir Heber Castro Figueiredo
 [Semana 1] - 07/01 até 09/01
 - [x] Testes iniciais para estudar o comportamento do android ao rodar vídeos
