@@ -12,7 +12,7 @@
 - [x] Busca por outras maneiras de identificar um vídeo tocando (implementação não funcionando no G100)
 
 [Semana 4] - 28/01 até 30/01
-- [ ] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
+- [x] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
 
 # Alcir Heber Castro Figueiredo
 [Semana 1] - 07/01 até 09/01
