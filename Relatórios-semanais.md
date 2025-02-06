@@ -13,6 +13,7 @@
 
 [Semana 4] - 28/01 até 30/01
 - [x] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
+- [ ] Ajuda no porte da funcionalidade e da reintrodução da galeria do AOSP no g100
 
 # Alcir Heber Castro Figueiredo
 [Semana 1] - 07/01 até 09/01
