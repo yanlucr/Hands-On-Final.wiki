@@ -21,6 +21,14 @@
 - [x] Exploração inicial do código fonte do android (SystemUI, MediaRouter, AudioService)
 - [x] Participação da organização do planejamento das atividades da equipe
 
+[Semana 2] - 09/01 até 16/01
+- [x] Implementação inicial da rotação de tela (funciona para qualquer áudio)
+
+[Semana 3] - 21/01 até 23/01
+- [x] Busca por outras maneiras de identificar um vídeo tocando 
+
+[Semana 4] - 28/01 até 30/01
+- [x] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
 
 # Odalisio Leite da Silva Neto
 
