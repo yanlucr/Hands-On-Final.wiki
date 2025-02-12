@@ -13,7 +13,13 @@
 
 [Semana 4] - 28/01 até 30/01
 - [x] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
-- [ ] Ajuda no porte da funcionalidade e da reintrodução da galeria do AOSP no g100
+- [x] Porte da funcionalidade e da reintrodução da galeria do AOSP no g100-
+
+[Semana 5] - 04/02 até 06/02
+- [x] Porte do serviço de sistema no g100 (sem aplicativos funcionando, mas serviço funcionando via cli)
+
+[Semana 6] - 11/02 até 13/02
+- [x] Modificação da galeria do lineageos para usar serviço do sistema
 
 # Alcir Heber Castro Figueiredo
 [Semana 1] - 07/01 até 09/01
