@@ -93,7 +93,7 @@
 - [x] testes de cenário na animação de carregamento 
 
 [Semana 5] - 04/02 até 06/02
-- [] Port da animação para AOSP
+- [ ] Port da animação para AOSP
 
 [Semana 6] - 11/02 até 13/02
 - [x] conversão de kotlin para java da animação de carregamento
