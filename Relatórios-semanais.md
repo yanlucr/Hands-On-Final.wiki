@@ -83,8 +83,20 @@
 
 [Semana 2] - 09/01 até 16/01
 - [x] Conversão dos Shader (Circle, Ellipse e Rounded Box) para Python
-- [ ] Criaçao de um novo Shader para carregamento
+- [X] Criaçao de um novo Shader para carregamento
 - [ ] Implementação do novo Shader
+
+[Semana 3] - 21/01 até 23/01
+- [x] implementação da animação de carregamento no Android Studio
+
+[Semana 4] - 28/01 até 30/01
+- [x] testes de cenário na animação de carregamento 
+
+[Semana 5] - 04/02 até 06/02
+- [] Port da animação para AOSP
+
+[Semana 6] - 11/02 até 13/02
+- [x] conversão de kotlin para java da animação de carregamento
 
 
 # Pedro Jorge de Oliveira Sena Junior
