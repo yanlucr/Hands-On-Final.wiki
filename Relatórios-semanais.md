@@ -71,7 +71,10 @@
 - [x] Uso do AGSL Playground para testar os shaders de carregamento de borda
 - [x] Criação de um shader de carregamento e um vídeo de demonstração
 - [x] Criação da apresentação e organização da wiki
-
+- [x] Descoberta dos arquivos necessários para a animação do carregamento da bateria: LoadingAnimation.kt
+- [x] Criação do arquivo BorderShader.kt para incorporar o shader
+- [x] Incorporação do shader criado no LineageOs e teste de funcionalidade (Não funcionando ainda)
+> O código não aparenta ser chamado
 
 
 # Lucas do Nascimento Silva
