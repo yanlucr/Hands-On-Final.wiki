@@ -36,6 +36,14 @@
 [Semana 4] - 28/01 até 30/01
 - [x] Reimplementação da lógica de rotação de tela (broadcasting para serviço de sistema)
 
+[Semana 5] - 04/02 até 06/02
+- [x] Trabalhos iniciais para implementação da animação de carregamento utilizando shaders
+- [x] Confecção dos slides para a apresentação do ciclo 2
+
+[Semana 6] - 11/02 até 13/02
+- [x] Aprimoramento pontual da animação de carregamento
+- [x] Apoio na preparação dos slides, produzindo diagrama da arquitetura da rotação de tela
+ 
 # Odalisio Leite da Silva Neto
 
 [Semana 1] - 07/01 até 09/01
