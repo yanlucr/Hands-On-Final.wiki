@@ -55,6 +55,23 @@
 - [x] Teste da funcionalidade
 - [x] Melhorias da wiki home e da task 3.
 
+[Semana 4] - 28/01 até 30/01
+
+- [x] Tentativas de fazer o porte da funcionalidade e da reintrodução da galeria do AOSP no g100
+- [x] Leitura de código fonte LineageOS/android_device_motorola_nio e LineageOS/android_vendor_lineage para descobrir onde está definido o Glimpse
+
+[Semana 5] - 04/02 até 06/02
+
+- [x] Porte do serviço de sistema no g100 (sem aplicativos funcionando, mas serviço funcionando via cli)
+- [x] Leitura do código fonte para entendimento dos shaders
+
+[Semana 6] - 11/02 até 13/02
+
+- [x] Leitura do código fonte para entendimento dos shaders
+- [x] Uso do AGSL Playground para testar os shaders de carregamento de borda
+- [x] Criação de um shader de carregamento e um vídeo de demonstração
+- [x] Criação da apresentação e organização da wiki
+
 
 
 # Lucas do Nascimento Silva
