@@ -73,7 +73,7 @@
 - [x] Porte do serviço de sistema no g100 (sem aplicativos funcionando, mas serviço funcionando via cli)
 - [x] Leitura do código fonte para entendimento dos shaders
 
-[Semana 6] - 11/02 até 13/02
+[Semana 6] - 11/02 até 23/02
 
 - [x] Leitura do código fonte para entendimento dos shaders
 - [x] Uso do AGSL Playground para testar os shaders de carregamento de borda
@@ -83,6 +83,24 @@
 - [x] Criação do arquivo BorderShader.kt para incorporar o shader
 - [x] Incorporação do shader criado no LineageOs e teste de funcionalidade (Não funcionando ainda)
 > O código não aparenta ser chamado
+
+
+[Semana 7] - 18/02 até 28/02
+
+
+- [x] Após diversos testes, foi notado que o arquivo LoadingAnimation.kt é uma funcionalidade depreciada. Dessa forma, o foco foi em fazer modificações no [WiredChargingRippleController.kt](https://github.com/yanlucr/Hands-On-Final/commit/02b12dd866cf7158c7adc800322d544c347ed4be#diff-7d598964a45e4907fb76ec73d2e1c245a87a07952c367497f179075ee72c2ccd)
+  * Uma das descobertas vendo o código fonte é a possibilidade de obter o nível da bateria através do batteryChangeStateCallback:
+![image](https://github.com/user-attachments/assets/1dce67f8-af56-49e2-b8d9-d918d99b7388)
+- [x] Correção do shader criado no LineageOs e teste de funcionalidade funcionando corretamente.
+* Reformulação do shader com as seguintes correções principais:
+  * Cálculo de distância (SDF) da borda
+  * Retorno do shader seguindo a [documentação do RuntimeShader](https://developer.android.com/reference/android/graphics/RuntimeShader):
+
+![image](https://github.com/user-attachments/assets/dba91dac-52b8-491e-ae03-5e0101b964ee)
+
+Nota: Foi concluído após diversos testes entre AGSLPlayground e no G100 que não existia problema no shader em si. E, com isso, olhando a documentação foi percebida a necessidade de multiplicar o alpha para cada coordenada (que não se faz necessário no AGSLPlayground). Com isso, a animação ocorre normalmente.
+ 
+
 
 
 # Lucas do Nascimento Silva
