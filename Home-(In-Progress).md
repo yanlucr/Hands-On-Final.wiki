@@ -29,9 +29,6 @@ Bem-vindo à wiki do projeto **SystemUI para Moto G100**. Aqui você encontrará
 
 ---
 
-## Como Contribuir
-Se você deseja contribuir para este projeto, confira as [diretrizes de contribuição](./CONTRIBUTING.md) e faça um pull request com suas mudanças!
-
 ## Recursos Úteis
 - [Repositório Oficial do Projeto](https://github.com/yanlucr/Hands-On-Final)
 - [Documentação do AOSP](https://source.android.com/)
